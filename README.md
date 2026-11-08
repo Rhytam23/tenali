@@ -140,9 +140,9 @@ It is built to run on a single VPS — `tenali.fun` — with one Node process se
       <td align="center"><b>1200</b><br/><sub>commits</sub></td>
       <td align="center"><b>131</b><br/><sub>PRs merged</sub></td>
       <td align="center"><b>65</b><br/><sub>GitHub contributors</sub></td>
-      <td align="center"><b>⭐ 20</b><br/><sub>stars</sub></td>
-      <td align="center"><b>🍴 106</b><br/><sub>forks</sub></td>
-      <td align="center"><b>🐛 98</b><br/><sub>open issues</sub></td>
+      <td align="center"><b>⭐ 0</b><br/><sub>stars</sub></td>
+      <td align="center"><b>🍴 0</b><br/><sub>forks</sub></td>
+      <td align="center"><b>🐛 0</b><br/><sub>open issues</sub></td>
     </tr>
   </table>
 </p>
@@ -708,7 +708,7 @@ tenali.fun
 ### 🥇 Leaderboard
 
 <!-- live-rank:start -->
-_Live data — last regenerated 2026-11-01 · auto-refreshed by [`github-actions[bot]`](https://github.com/features/actions) on every push to `main` and every 12h._
+_Live data — last regenerated 2026-11-08 · auto-refreshed by [`github-actions[bot]`](https://github.com/features/actions) on every push to `main` and every 12h._
 
 | # | 👤 Real Name | 🔗 GitHub ID | 📝 Commits | 🔀 PRs | 🏷️ Role |
 |--:|:-------------|:-------------|----------:|-----:|:--------|
